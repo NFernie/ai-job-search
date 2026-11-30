@@ -4,7 +4,7 @@ framework_version: 1.1.1
 
 # Candidate Profile
 
-**Source note (setup Path A, 27 Aug 2026):** Rebuilt from `documents/cv/Nicholas Fernie CV 2026.pdf`, `documents/cv/Nicholas Fernie_Skills.pdf`, `documents/cv/List of Publications_NicholasFernie.pdf`, and `documents/linkedin/Profile.pdf`. Work *type* is taken from the Skills PDF; publications are the four papers on the publications list only. LinkedIn supplies official Santos titles and date splits. CV 2026 supplies the Cooper Basin narrative, contact details, education names, training, and vacation-programme work.
+**Source note (updated 30 Nov 2026):** Refreshed from uploaded `Nicholas Fernie CV 2026.pdf` and `Nicholas Fernie Official Transcript.pdf` (University of Adelaide, issued 24 Mar 2016). Prior build (27 Aug 2026) also used `documents/cv/Nicholas Fernie_Skills.pdf`, publications list, and `documents/linkedin/Profile.pdf`. Work *type* remains anchored to the Skills PDF where it differs from CV wording; CV 2026 is authoritative for narrative, training, software list, and header contact/location. Transcript is authoritative for undergraduate GPA and undergraduate prizes/courses.
 
 **Cross-reference resolutions (applied):**
 1. **Santos titles:** LinkedIn granular titles and dates (Graduate Wellsite Geologist; Geomechanist; Development Geologist). Work content from CV 2026 + Skills PDF.
@@ -42,9 +42,13 @@ framework_version: 1.1.1
 | Degree | Period | Institution | Key Topics |
 |--------|--------|-------------|------------|
 | Master of Philosophy in Geoscience | 2017-2019 | University of Adelaide | Thesis: "Thermal History of Central Australia: Cooper Basin, South Australia & Anmatjira Ranges, Northern Territory: Insights from Apatite Fission Track & U-Pb Thermochronology." Heavy mineral geology, thermochronology, sediment provenance, field geology, structural geology. |
-| Bachelor of Geophysics and Applied Geology with First Class Honours | 2013-2016 | University of Adelaide | Honours GPA 7.00. Honours thesis: low-temperature thermochronology of the Ghanaian (Ghanese) margin in the context of Equatorial Atlantic rifting during the Cretaceous (published as Fernie et al., 2018). Undergraduate GPA 5.98. Courses: sedimentary geology, tectonics and structural geology, geophysics, ArcGIS, remote sensing, field geoscience, igneous and metamorphic geology, physics, statistics, mineral and energy resources, Earth systems history. |
+| Bachelor of Geophysics and Applied Geology with First Class Honours | 2013-2016 | University of Adelaide | Honours GPA 7.00. Honours thesis: low-temperature thermochronology of the Ghanaian margin in the context of Equatorial Atlantic rifting during the Cretaceous (published as Fernie et al., 2018). **Undergraduate GPA 5.958** (official transcript, conferred 31 Dec 2015). Transcript courses include sedimentary and structural geology, geophysics, exploration methods, tectonics, field geoscience, GIS for environmental management, remote sensing, mineral and energy resources, Earth systems history, chemistry, physics, statistics, and **Spanish IIA/IIB** (Credit/Distinction). |
 
-**ExxonMobil field trip (Apr 2018):** Four-day graduate-recruitment field trip, Cape Liptrap, south-eastern Victoria. Lectures, table-top exercises, field localities.
+**ExxonMobil field trip (Apr 2018):** Four-day graduate-recruitment field trip, Cape Liptrap, south-eastern Victoria (on CV 2026). Lectures, table-top exercises, field localities.
+
+**MPhil conferral:** Academically qualified 21 November 2019 (Adelaide Graduate Centre letter on file: `documents/diplomas/Nicholas Fernie_MPhil.pdf`). Thesis title matches CV/transcript wording (Anmatjira Range vs Ranges varies by source; use CV form for applications).
+
+**Undergraduate prize (transcript):** Faculty of Sciences **Outstanding Academic Achievement Award**, 2015 BSc.
 
 ## Professional Experience
 
@@ -59,8 +63,9 @@ Joined the Cooper/NT group in 2021. Almost eight years at Santos in total (Jan 2
 - As project lead: the team delivered a **22-well tight gas appraisal campaign**.
 
 **Cooper Oil (2023-present):**
-- Geosteered **7 horizontal wells in four fields**, targeting shallow marine and onshore fluvial reservoirs.
-- Geology-driven static model builds; honours reservoir architecture from core-scale information through to modern analogue recognition.
+- Geosteered **7 horizontal wells in four fields**, targeting shallow marine, continental, and lacustrine fluvial reservoirs.
+- Geology-driven static model builds; honours reservoir architecture from core-scale information through to modern analogue selection (CV: SedBase workflow; partial-analogue selection).
+- CV: basin-wide opportunity-screening tools; resource-to-reserve upgrades from campaigns.
 
 **Skills PDF (work type for this period and adjacent Santos years):**
 - Static modelling: static-to-dynamic workflows; Petrel workflow builds for automation; uncertainty analysis using Petrel tools; seismic depth conversions; regional modelling; local (field-level) modelling; opportunity generation.
@@ -72,9 +77,9 @@ Joined the Cooper/NT group in 2021. Almost eight years at Santos in total (Jan 2
 ### Geomechanist - Santos Ltd (Feb 2020 - Feb 2021)
 Brisbane, Queensland, Australia
 - Development of mechanical earth models (MEMs).
-- Offset well reviews.
-- Frac reviews.
-- CV: large exposure to operations geology and geomechanics in the Subsurface Ops group; routinely participating in field geology, well planning, and horizontal drilling.
+- Offset well reviews; fracture stimulation reviews.
+- Exposure across Santos assets including **PNG, CSG, North-West Shelf**, and onshore Cooper Basin (CV 2026).
+- Large exposure to operations geology and geomechanics in Subsurface Ops; field geology, well planning, and horizontal drilling support.
 
 ### Graduate Wellsite Geologist - Santos Ltd (Jan 2019 - Jan 2020)
 Adelaide, South Australia, Australia
@@ -89,8 +94,7 @@ Adelaide, South Australia, Australia
 
 ### Vacation Student - Horizon Oil (Nov 2015 - Feb 2016)
 Sydney, New South Wales, Australia
-- Subsurface team; collation and interpretation of data for oil and gas fields in the South China Sea.
-- Wireline logs, seismic interpretation, core analysis, PVT data, structural mapping, and reservoir data.
+- South China Sea, **Beibu Gulf** (CV 2026): wireline-log interpretation, seismic interpretation, core analysis, PVT data, structural mapping, and reservoir data with the subsurface team.
 
 ## Independent Projects
 - **Geosteering Guide** (https://github.com/NFernie/Geosteering_Guide): Independent decision-support tool for horizontal well drilling (not a Santos production system). Petrel LAS/survey/tops/XYZ exports; Cooper Basin Stimpee analogue wells. CV also records 2025-2026 self-learning of AI tools in Cursor / Claude Code for niche fit-for-purpose tools, apps, and websites.
@@ -109,30 +113,28 @@ Sydney, New South Wales, Australia
 ### Software & Tools
 - Petrel (static models, workflows, uncertainty, depth conversion)
 - Petrosys
-- GIS tools
-- tNavigator (LinkedIn top skill; static-to-dynamic handoff)
-- Microsoft Office
-- Cursor / Claude Code (fit-for-purpose tools; do not lead geoscience CVs with this unless the posting asks)
+- GIS
+- tNavigator (static-to-dynamic handoff; LinkedIn top skill)
+- Microsoft Office / Microsoft Suite
+- **Claude Code**, Cursor (fit-for-purpose subsurface tools; name **Claude Code** in application copy when AI tooling is mentioned)
+- Additional exposure (CV 2026): Kappa Rubis, ZetaWare, @Risk, RokDoc
 
-### Honest gaps (do not invent these)
-- Quantitative seismic interpretation (have qualitative seismic interpretation from Horizon vacation, seismic depth conversions, and a 2025 Seismic Geomorphology and Seismic Stratigraphy course; that is **not** QI)
-- Volumetric assessment as a named professional skill (not on the Skills PDF)
-- Wellwork / well intervention (Skills cover drill-well planning and wellsite operations, not intervention)
-- Malay language
+### Honest gaps (do not invent beyond CV + Skills PDF)
+- **Quantitative seismic interpretation** (qualitative seismic work from Horizon vacation, depth conversions, and 2025 Seismic Geomorphology and Seismic Stratigraphy course is **not** QI)
+- **Volumetric assessment:** CV 2026 lists it under static-modelling competencies; it was **not** on the Skills PDF. Use only where it truthfully reflects Petrel modelling work already described; do not inflate into standalone reserves-certification ownership.
+- **Wellwork / well intervention** (drill-well planning and wellsite operations only)
+- **Malay language**
 
-## Additional Training (CV 2026)
-- 2025-2026: self-learning AI tools, focused on Cursor / Claude Code
-- 2019-2026: various soft skills and LEAP training
-- 2025: Seismic Geomorphology and Seismic Stratigraphy
-- 2025: Fluvial Systems - First Principles to Development
-- 2025: Reservoir Model Design Training
+## Additional Training (CV 2026, Nov 2026 refresh)
+- 2026: De Grey River, Dryland Delta Field Work
+- 2025: Brian Willis Fluvial Workshop; Seismic Geomorphology and Seismic Stratigraphy; Reservoir Model Design
 - 2024: Geostatistical Modelling for Reservoir Characterisation
-- 2023: Sedimentology & Stratigraphy for Field Development Workshop
-- 2022: Geostatistical modelling & Reservoir Characterization
+- 2023: Sedimentology and Stratigraphy for Field Development
 - 2022: Development Planning for Mature Fields
 - 2021: Non-marine Reservoirs & Sequence Stratigraphy
-- 2020: Practical Petroleum Systems Analysis
-- 2019: Prospect maturation and risk
+- 2025-2026: self-learning AI-assisted development (**Claude Code**, Cursor) for fit-for-purpose subsurface tools
+- 2019-2026: various soft skills and LEAP training (from prior profile notes)
+- 2020: Practical Petroleum Systems Analysis; 2019: Prospect maturation and risk (from prior notes)
 
 ## Professional Memberships
 - PESA and Geological Society of Australia (from 2015)
@@ -148,6 +150,7 @@ Author or co-author list from `documents/cv/List of Publications_NicholasFernie.
 
 ## Awards
 - First Class Honours (GPA 7.00), University of Adelaide.
+- Faculty of Sciences **Outstanding Academic Achievement Award** (2015 BSc, official transcript).
 
 ## References
 More references available upon request. Named referees have not been added (no reference letters in `documents/references/`).

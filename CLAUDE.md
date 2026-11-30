@@ -1,6 +1,6 @@
 # Job Application Assistant for Nicholas Fernie
 
-<!-- SETUP: Profile rebuilt 27 Aug 2026 from documents/cv (CV 2026, Skills PDF, publications list) and documents/linkedin/Profile.pdf. -->
+<!-- SETUP: Profile refreshed 30 Nov 2026 from documents/cv (CV 2026), documents/diplomas (Official Transcript, MPhil letter); prior 27 Aug 2026 build used Skills PDF, publications list, LinkedIn. -->
 
 ## Role
 This repo is a job application workspace. Claude acts as a career advisor and application assistant for Nicholas Fernie, helping with:
@@ -30,30 +30,31 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
   - Thesis: "Thermal History of Central Australia: Cooper Basin, South Australia & Anmatjira Ranges, Northern Territory: Insights from Apatite Fission Track & U-Pb Thermochronology."
   - Topics: Cooper Basin thermal history, AFT, U-Pb thermochronology, sediment provenance, structural geology
 - **Bachelor of Geophysics and Applied Geology with First Class Honours** (2013-2016) - University of Adelaide
-  - Honours GPA 7.00; undergraduate GPA 5.98
+  - Honours GPA 7.00; undergraduate GPA 5.958 (official transcript)
+  - Faculty of Sciences Outstanding Academic Achievement Award (2015 BSc)
   - Honours thesis: low-temperature thermochronology of the Ghanaian margin and Equatorial Atlantic rifting (published Fernie et al., 2018)
 
 ### Professional Experience
 - **Development Geologist** (Feb 2021 - Present) - **Santos Ltd** (Brisbane, Australia)
   - Cooper Central tight gas from 2021: conventional secondary targets; project-lead 22-well tight gas appraisal campaign, Moomba
-  - Cooper Oil from 2023: geology-driven static models; geosteered 7 horizontal wells in four fields (shallow marine and fluvial)
+  - Cooper Oil from 2023: geology-driven static models; geosteered 7 horizontal wells in four fields (shallow marine, continental, lacustrine fluvial); SedBase partial-analogue workflow; basin opportunity-screening tools
 - **Geomechanist** (Feb 2020 - Feb 2021) - **Santos Ltd** (Brisbane, Australia)
-  - MEMs, offset well reviews, frac reviews; well planning and horizontal drilling support
+  - MEMs, offset well reviews, frac reviews; portfolio exposure (PNG, CSG, North-West Shelf, Cooper); well planning and horizontal drilling support
 - **Graduate Wellsite Geologist** (Jan 2019 - Jan 2020) - **Santos Ltd** (Adelaide, Australia)
   - Onshore and offshore wellsite: mudlogging, coring, wireline logging, reporting
 - **Vacation Student** (Nov 2016 - Mar 2017) - **Santos Ltd** (Adelaide)
   - Tanumbirini-1 thermal history, McArthur Basin
 - **Vacation Student** (Nov 2015 - Feb 2016) - **Horizon Oil** (Sydney)
-  - South China Sea subsurface: wireline, seismic interpretation, core, PVT, structural mapping
+  - South China Sea, Beibu Gulf: wireline, seismic interpretation, core, PVT, structural mapping
 
 ### Technical Skills
 - **Primary:** reservoir characterization; well-log interpretation; Petrel static modelling (uncertainty, depth conversion, automation); sequence stratigraphy; opportunity generation; field development and drill-well planning; horizontal geosteering; wellsite operations
 - **Secondary:** geomechanics (MEMs, frac reviews); tNavigator static-to-dynamic handoff; GIS / Petrosys; Cursor / Claude Code for fit-for-purpose tools
 - **Domain:** Cooper Basin oil and tight gas; shallow marine, fluvial, shale, fractured granite plays; production geology (compartmentalization, recovery factor)
-- **Software:** Petrel; Petrosys; GIS; tNavigator; Microsoft Office
+- **Software:** Petrel; Petrosys; GIS; tNavigator; Microsoft Office; Claude Code and Cursor (fit-for-purpose tools). Additional exposure: Kappa Rubis, ZetaWare, @Risk, RokDoc (per CV 2026)
 
 ### Certifications
-- Selected short courses 2019-2025 including Seismic Geomorphology and Seismic Stratigraphy, Reservoir Model Design, Geostatistical Modelling for Reservoir Characterisation, sequence stratigraphy, Development Planning for Mature Fields (see 01-candidate-profile.md)
+- Selected training through 2026: De Grey River Dryland Delta Field Work (2026); Brian Willis Fluvial Workshop; Seismic Geomorphology and Seismic Stratigraphy; Reservoir Model Design; Geostatistical Modelling for Reservoir Characterisation; field-development workshops (see 01-candidate-profile.md)
 
 ### Publications
 - Nixon, A., Fernie, N., Glorie, S., Hand, M., & Bendell, B. (2024). Thermal evolution and sediment provenance of the Cooper-Eromanga Basin: Insights from detrital apatite. *Basin Research*.
@@ -63,12 +64,13 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ### Awards
 - First Class Honours (GPA 7.00), University of Adelaide
+- Faculty of Sciences Outstanding Academic Achievement Award (2015 BSc)
 
 ### Behavioral Profile
 - **Operations-to-development specialist** - wellsite, geomechanics, tight gas campaigns, oil horizontals
 - **Campaign delivery** - 22-well appraisal lead; 100+ onshore wells overseen
 - **Strengths:** geology-driven static models; safety and team communication; core-to-analogue sedimentology
-- **Growth areas:** quantitative seismic interpretation; volumetric assessment as a named skill
+- **Growth areas:** quantitative seismic interpretation; volumetric language on CV 2026 should stay tied to described Petrel/static-modelling work (not reserves-certification inflation)
 - **Thrives in:** integrated subsurface teams next to drill-well and reservoir decisions
 
 ### What Excites You

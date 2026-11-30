@@ -33,7 +33,7 @@ Nicholas Fernie is a **development geologist who stays close to the well**. The 
 
 ## Growth Areas (frame positively in applications)
 - **Quantitative seismic interpretation:** Horizon vacation plus depth conversions plus a 2025 seismic geomorphology/stratigraphy course are the bridge, not QI mastery.
-- **Volumetrics as a named skill:** opportunity generation is documented; volumetric assessment is not on the Skills PDF. Do not claim it.
+- **Volumetrics:** CV 2026 lists volumetric assessment with static modelling; Skills PDF did not. Frame as part of Petrel/modelling practice already described, not standalone reserves authority.
 
 ## Mapping to Job Posting Language
 
